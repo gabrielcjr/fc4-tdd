@@ -14,9 +14,9 @@
     "reflect-metadata": "^0.2.2",
     "sqlite3": "^5.1.7",
     "ts-node": "^10.9.2",
-    "typeorm": "^0.3.20",
+    "typeorm": "^0.3.31",
     "typescript": "^5.7.2",
-    "uuid": "^11.0.3"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
@@ -27,5 +27,28 @@
     "supertest": "^7.0.0",
     "jest": "^29.7.0",
     "ts-jest": "^29.2.5"
+  },
+  "overrides": {
+    "http-cache-semantics": "^4.3.0",
+    "semver": "^7.8.6",
+    "tar": "^8.0.2",
+    "cross-spawn": "^7.1.1",
+    "minimatch": "^11.0.8",
+    "glob": "^15.0.19",
+    "qs": "^6.16.1",
+    "body-parser": "^1.20.9",
+    "ip-address": "^10.7.4",
+    "proxy-addr": "^2.0.8",
+    "brace-expansion": "^2.1.7",
+    "js-yaml": "^3.15.2",
+    "browserslist": "^4.28.7",
+    "form-data": "^4.0.6",
+    "@babel/core": "^7.29.6",
+    "@tootallnate/once": "^2.0.1",
+    "picomatch": "^2.3.2",
+    "diff": "^4.0.4",
+    "tar-fs": "^2.1.4",
+    "sha.js": "^2.4.12",
+    "formidable": "^3.5.3"
   }
 }
